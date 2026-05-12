@@ -1,0 +1,8 @@
+{
+  "dir": "/Users/tanish/printing-press/.runstate/mission-control-final-e0f79aed/runs/20260511-220650/working/kickstarter-pp-cli",
+  "workflows": null,
+  "verdict": "workflow-pass",
+  "issues": [
+    "no workflow manifest found, skipping"
+  ]
+}

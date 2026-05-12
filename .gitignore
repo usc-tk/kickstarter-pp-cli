@@ -1,0 +1,26 @@
+# Built binary (release artifacts come from goreleaser)
+/kickstarter-pp-cli
+/kickstarter-pp-mcp
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local builds + caches
+/build/
+/dist/
+*.test
+*.out
+coverage.txt
+
+# Local database (user-data path; should never be tracked)
+*.db
+*.db-journal
+*.db-wal
+
+# Go workspace files
+go.work
+go.work.sum
